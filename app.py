@@ -1,4 +1,4 @@
-def add(x,y,a):
-    return x+y+a
+def add(x,y,z):
+    return x+y+z
 def sub(x,y):
     return x-y
